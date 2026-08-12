@@ -1,4 +1,5 @@
 # glob-path-matcher
+![CI](https://github.com/FerrowAI/glob-path-matcher/actions/workflows/ci.yml/badge.svg)
 
 Zero-dependency glob path matching for TypeScript/JavaScript: `*`, `**`,
 `?`, `[abc]`/`[a-z]`/`[!abc]` character classes, `{a,b}` brace alternation,
