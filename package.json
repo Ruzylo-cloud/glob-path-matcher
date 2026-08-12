@@ -1,0 +1,33 @@
+{
+  "name": "glob-path-matcher",
+  "version": "1.0.0",
+  "description": "Zero-dependency glob path matching: *, **, ?, [abc]/[a-z] classes, {a,b} braces, negation, dotfile policy, case sensitivity, a compile() reusable matcher, and matchList() with .gitignore-style negation-order semantics.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "llms.txt"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "glob",
+    "glob-matcher",
+    "minimatch",
+    "gitignore",
+    "path-matching",
+    "wildcard",
+    "brace-expansion",
+    "agent-tools"
+  ],
+  "author": "Ruzylo-cloud",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

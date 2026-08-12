@@ -1,0 +1,25 @@
+# glob-path-matcher
+
+> Zero-dependency glob matching (*, **, ?, [classes], {braces}, negation, dotfile policy) with a compile() reusable matcher and .gitignore-style matchList().
+
+glob-path-matcher tests paths against glob patterns without any runtime
+dependency: `*`/`**`/`?`/character-classes/brace-alternation, a
+configurable dotfile policy, case sensitivity, and safe pattern-to-regex
+conversion (every literal is escaped). `matchList` applies patterns in
+order with `.gitignore`-style negation semantics (last match wins).
+
+## API
+
+- `compile(pattern: string, options?: GlobOptions): CompiledMatcher` — `CompiledMatcher = { pattern: string; negated: boolean; test(path: string): boolean }`.
+- `match(pattern: string, path: string, options?: GlobOptions): boolean`
+- `matchList(patterns: string[], paths: string[], options?: GlobOptions): string[]`
+- `expandBraces(pattern: string): string[]`
+- `interface GlobOptions { caseSensitive?: boolean; dot?: boolean }` — both default per README (caseSensitive: true, dot: false).
+
+## Install
+
+```bash
+npm install glob-path-matcher
+```
+
+Part of the Ferrow open-source toolkit: https://github.com/Ruzylo-cloud/ferrow-toolkit — sponsored by https://ferrow.ai
