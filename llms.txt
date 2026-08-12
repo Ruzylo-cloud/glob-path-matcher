@@ -22,4 +22,4 @@ order with `.gitignore`-style negation semantics (last match wins).
 npm install glob-path-matcher
 ```
 
-Part of the Ferrow open-source toolkit: https://github.com/Ruzylo-cloud/ferrow-toolkit — sponsored by https://ferrow.ai
+Part of the Ferrow open-source toolkit: https://github.com/FerrowAI/ferrow-toolkit — sponsored by https://ferrow.ai
