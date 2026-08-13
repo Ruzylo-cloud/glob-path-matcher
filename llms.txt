@@ -19,7 +19,7 @@ order with `.gitignore`-style negation semantics (last match wins).
 ## Install
 
 ```bash
-npm install glob-path-matcher
+npm install @ferrow/glob-path-matcher
 ```
 
 Part of the Ferrow open-source toolkit: https://github.com/FerrowAI/ferrow-toolkit — sponsored by https://ferrow.ai

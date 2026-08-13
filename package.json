@@ -1,5 +1,5 @@
 {
-  "name": "glob-path-matcher",
+  "name": "@ferrow/glob-path-matcher",
   "version": "1.0.0",
   "description": "Zero-dependency glob path matching: *, **, ?, [abc]/[a-z] classes, {a,b} braces, negation, dotfile policy, case sensitivity, a compile() reusable matcher, and matchList() with .gitignore-style negation-order semantics.",
   "main": "dist/index.js",

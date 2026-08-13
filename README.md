@@ -18,7 +18,7 @@ pattern is ever interpreted as raw regex).
 ## Install
 
 ```bash
-npm install glob-path-matcher
+npm install @ferrow/glob-path-matcher
 ```
 
 ## Quickstart
